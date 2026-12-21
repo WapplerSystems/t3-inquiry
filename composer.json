@@ -47,7 +47,10 @@
 	},
 	"require-dev": {
 		"typo3/testing-framework": "^9.0",
-		"phpunit/phpunit": "^11.0"
+		"phpunit/phpunit": "^11.0",
+		"wapplersystems/typo3-security": "dev-main",
+		"typo3/cms-extbase": "^14.0",
+		"typo3/cms-fluid": "^14.0"
 	},
 	"autoload-dev": {
 		"psr-4": {
@@ -57,8 +60,22 @@
 	},
 	"config": {
 		"allow-plugins": {
+			"phpstan/extension-installer": true,
 			"typo3/class-alias-loader": true,
 			"typo3/cms-composer-installers": true
 		}
+	},
+	"repositories": [
+		{
+			"name": "typo3-security",
+			"type": "vcs",
+			"url": "https://github.com/WapplerSystems/typo3-security"
+		}
+	],
+	"scripts": {
+		"security": "typo3-security"
+	},
+	"scripts-descriptions": {
+		"security": "Security checks (wapplersystems/typo3-security): composer audit, Psalm taint analysis, PHPStan, Semgrep"
 	}
 }

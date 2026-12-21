@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<files psalm-version="7.46.0@69850554cd4efebc0a06623f867636578b9e2982">
+  <file src="Classes/Controller/InquiryController.php">
+    <TaintedTimingComparison>
+      <code><![CDATA[$item['hash'] !== $hash]]></code>
+      <code><![CDATA[in_array($hash, array_column($storedItems, 'hash'), true)]]></code>
+    </TaintedTimingComparison>
+  </file>
+</files>

@@ -1,0 +1,73 @@
+parameters:
+	ignoreErrors:
+		-
+			message: '#^Call to an undefined method TYPO3\\CMS\\Form\\Domain\\Model\\Renderable\\AbstractRenderable\:\:setDefaultValue\(\)\.$#'
+			identifier: method.notFound
+			count: 1
+			path: ../../Classes/Form/Factory/InquiryFormFactory.php
+
+		-
+			message: '#^Call to an undefined method TYPO3\\CMS\\Form\\Domain\\Model\\Renderable\\AbstractRenderable\:\:setProperty\(\)\.$#'
+			identifier: method.notFound
+			count: 1
+			path: ../../Classes/Form/Factory/InquiryFormFactory.php
+
+		-
+			message: '#^PHPDoc tag @var with type TYPO3\\CMS\\Form\\Domain\\Model\\Renderable\\AbstractRenderable is not subtype of native type TYPO3\\CMS\\Form\\Domain\\Model\\FormElements\\FormElementInterface\.$#'
+			identifier: varTag.nativeType
+			count: 1
+			path: ../../Classes/Form/Factory/InquiryFormFactory.php
+
+		-
+			message: '#^Call to an undefined method TYPO3\\CMS\\Form\\Domain\\Model\\Renderable\\AbstractRenderable\:\:setDefaultValue\(\)\.$#'
+			identifier: method.notFound
+			count: 1
+			path: ../../Classes/Form/Factory/QuickInquiryFormFactory.php
+
+		-
+			message: '#^Call to an undefined method TYPO3\\CMS\\Form\\Domain\\Model\\Renderable\\AbstractRenderable\:\:setProperty\(\)\.$#'
+			identifier: method.notFound
+			count: 1
+			path: ../../Classes/Form/Factory/QuickInquiryFormFactory.php
+
+		-
+			message: '#^PHPDoc tag @var with type TYPO3\\CMS\\Form\\Domain\\Model\\Renderable\\AbstractRenderable is not subtype of native type TYPO3\\CMS\\Form\\Domain\\Model\\FormElements\\FormElementInterface\.$#'
+			identifier: varTag.nativeType
+			count: 1
+			path: ../../Classes/Form/Factory/QuickInquiryFormFactory.php
+
+		-
+			message: '#^Parameter \#1 \$section of method WapplerSystems\\Inquiry\\Form\\Factory\\QuickInquiryFormFactory\:\:addFormElement\(\) expects TYPO3\\CMS\\Form\\Domain\\Model\\FormElements\\AbstractSection, TYPO3\\CMS\\Form\\Domain\\Model\\Renderable\\AbstractRenderable given\.$#'
+			identifier: argument.type
+			count: 4
+			path: ../../Classes/Form/Factory/QuickInquiryFormFactory.php
+
+		-
+			message: '#^Property WapplerSystems\\Inquiry\\Form\\Factory\\QuickInquiryFormFactory\:\:\$requestTextTemplateRepository is never read, only written\.$#'
+			identifier: property.onlyWritten
+			count: 1
+			path: ../../Classes/Form/Factory/QuickInquiryFormFactory.php
+
+		-
+			message: '#^If condition is always true\.$#'
+			identifier: if.alwaysTrue
+			count: 1
+			path: ../../Classes/ViewHelpers/Button/QuickFormViewHelper.php
+
+		-
+			message: '#^Parameter \#2 \$attributeValue of method TYPO3Fluid\\Fluid\\Core\\ViewHelper\\TagBuilder\:\:addAttribute\(\) expects array\|bool\|string\|Traversable\|UnitEnum\|null, int given\.$#'
+			identifier: argument.type
+			count: 1
+			path: ../../Classes/ViewHelpers/Button/QuickFormViewHelper.php
+
+		-
+			message: '#^Parameter \#2 \$attributeValue of method TYPO3Fluid\\Fluid\\Core\\ViewHelper\\TagBuilder\:\:addAttribute\(\) expects array\|bool\|string\|Traversable\|UnitEnum\|null, int given\.$#'
+			identifier: argument.type
+			count: 1
+			path: ../../Classes/ViewHelpers/Button/ToggleItemViewHelper.php
+
+		-
+			message: '#^Call to function is_object\(\) with object will always evaluate to true\.$#'
+			identifier: function.alreadyNarrowedType
+			count: 2
+			path: ../../Classes/ViewHelpers/Form/RequestTypeSelectViewHelper.php

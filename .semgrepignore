@@ -1,0 +1,4 @@
+# Read by Semgrep in addition to the excludes of typo3-security (Tests, .Build, vendor, .cache, Build/semgrep).
+# Build/e2e builds the throwaway TYPO3 instance the browser tests in CI run against (router for PHP's built-in
+# server, seed script). It is test tooling and never part of an installed extension.
+Build/e2e/
